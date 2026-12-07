@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.venv/
+.env
+Thumbs.db
+.DS_Store
+# Never commit PDK / Cadence library files
+*.scs
+cds.lib
+.cdsinit
+gpdk*/
